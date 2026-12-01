@@ -3,578 +3,506 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Beyond the Stereotype | Women in Music</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Women in Music</title>
 
 <style>
-:root {
-    --background: #f5f1fa;
-    --surface: #ffffff;
-    --text: #242033;
-    --accent: #59408c;
-}
-
 * {
-    box-sizing: border-box;
+  box-sizing: border-box;
 }
 
 body {
-    font-family: Arial, sans-serif;
-    background: var(--background);
-    color: var(--text);
-    margin: 0;
-    font-size: 18px;
-    line-height: 1.7;
-}
-
-body.contrast {
-    --background: #000000;
-    --surface: #151515;
-    --text: #ffffff;
-    --accent: #ffe066;
+  font-family: Arial, sans-serif;
+  background: #f4effa;
+  color: #241b35;
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.6;
 }
 
 header {
-    background: #38245e;
-    color: white;
-    padding: 45px 20px;
-    text-align: center;
+  background: #503478;
+  color: white;
+  padding: 35px 20px;
+  text-align: center;
 }
 
-header h1 {
-    font-size: 2.2em;
-    margin: 0;
+h1 {
+  margin: 0;
 }
 
 main {
-    max-width: 950px;
-    margin: auto;
-    padding: 20px;
+  max-width: 850px;
+  margin: auto;
+  padding: 20px;
 }
 
 section {
-    background: var(--surface);
-    padding: 25px;
-    margin-bottom: 24px;
-    border-radius: 15px;
-}
-
-h2, h3 {
-    line-height: 1.4;
+  background: white;
+  padding: 24px;
+  border-radius: 15px;
+  margin-bottom: 20px;
 }
 
 button {
-    font: inherit;
-    background: var(--accent);
-    color: white;
-    padding: 12px 20px;
-    border: 2px solid transparent;
-    border-radius: 8px;
-    cursor: pointer;
-    margin: 5px;
-    min-height: 48px;
+  background: #503478;
+  color: white;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  padding: 14px 20px;
+  margin: 5px 0;
+  font: inherit;
+  cursor: pointer;
+  min-height: 48px;
 }
 
-body.contrast button {
-    color: black;
+button:hover {
+  background: #392454;
 }
 
-button:focus-visible, a:focus-visible {
-    outline: 4px solid #e68a00;
-    outline-offset: 4px;
-}
-
-button:disabled {
-    opacity: 0.65;
-    cursor: default;
-}
-
-.controls {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    padding: 15px;
-}
-
-.grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-    gap: 16px;
-}
-
-.profile {
-    border: 1px solid #888;
-    border-radius: 12px;
-    padding: 18px;
-}
-
-.role {
-    font-weight: bold;
-    color: var(--accent);
+button:focus-visible, a:focus-visible, textarea:focus-visible {
+  outline: 4px solid orange;
+  outline-offset: 4px;
 }
 
 .answer {
-    display: block;
-    width: 100%;
-    text-align: left;
-    margin: 10px 0;
+  display: block;
+  width: 100%;
+  text-align: left;
 }
 
 #feedback {
-    border-left: 5px solid var(--accent);
-    padding: 12px;
-    margin-top: 20px;
+  padding: 15px;
+  border-left: 5px solid #503478;
+  margin-top: 15px;
+}
+
+.profile {
+  border: 1px solid #888;
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 15px;
+}
+
+body.dark {
+  background: black;
+  color: white;
+}
+
+body.dark section {
+  background: #171717;
+}
+
+body.dark button {
+  background: yellow;
+  color: black;
+}
+
+body.dark a {
+  color: yellow;
 }
 
 textarea {
-    width: 100%;
-    min-height: 130px;
-    font: inherit;
-    padding: 12px;
-    background: var(--surface);
-    color: var(--text);
-    border: 2px solid #888;
-    border-radius: 8px;
-}
-
-a {
-    color: var(--accent);
+  width: 100%;
+  min-height: 100px;
+  font: inherit;
+  padding: 12px;
 }
 
 footer {
-    text-align: center;
-    padding: 25px;
+  text-align: center;
+  padding: 20px;
 }
 
-.skip {
-    position: absolute;
-    left: -9999px;
-}
-
-.skip:focus {
-    position: static;
-    display: block;
-    padding: 15px;
+[hidden] {
+  display: none !important;
 }
 </style>
 </head>
 
 <body>
 
-<a class="skip" href="#main">Skip to main content</a>
-
 <header>
-    <p>MUSIC • TECHNOLOGY • SOCIAL JUSTICE</p>
-    <h1>Beyond the Stereotype</h1>
-    <p>Celebrating women who create, lead and innovate in music.</p>
+  <h1>Women in Music</h1>
+  <p>Beyond the Stereotype</p>
+  <p>Representation. Accessibility. Innovation.</p>
 </header>
 
-<nav class="controls" aria-label="Accessibility controls">
-    <button onclick="changeText(2)">A+ Larger text</button>
-    <button onclick="changeText(-2)">A− Smaller text</button>
-    <button id="contrastButton"
-        aria-pressed="false"
-        onclick="toggleContrast()">
-        High contrast
-    </button>
-    <button onclick="resetAccessibility()">Reset</button>
-</nav>
+<main>
 
-<main id="main">
+<section aria-label="Accessibility settings">
+  <h2>Accessibility</h2>
 
-<section>
-    <h2>Who comes to mind?</h2>
+  <button id="contrast" type="button"
+    aria-pressed="false">
+    High contrast
+  </button>
 
-    <p>Imagine someone who invents a new musical instrument,
-    conducts an orchestra or develops music software.</p>
+  <button id="larger" type="button">
+    A+ Larger text
+  </button>
 
-    <p>What assumptions do you make about their gender,
-    background, abilities and expertise?</p>
-
-    <p><strong>Who gets to be recognised as a musical innovator?</strong></p>
+  <button id="reset" type="button">
+    Reset
+  </button>
 </section>
 
 <section>
-    <h2>Challenge your assumptions</h2>
+  <h2>Who comes to mind?</h2>
 
-    <p id="progress"></p>
+  <p>Imagine a person who invents a musical instrument,
+  conducts an orchestra or develops music technology.</p>
 
-    <h3 id="question" tabindex="-1"></h3>
+  <p>Who did you imagine?</p>
 
-    <div id="answers"></div>
+  <button id="reveal" type="button"
+    aria-expanded="false"
+    aria-controls="assumption">
+    Challenge your assumptions
+  </button>
 
-    <div id="feedback" role="status" aria-live="polite">
-        Choose an answer to discover more.
-    </div>
+  <div id="assumption" hidden>
+    <p>Women can be composers, conductors, engineers,
+    programmers and technology innovators.</p>
 
-    <button id="next" onclick="nextQuestion()" hidden>
-        Next question
-    </button>
+    <p>Gender does not determine musical or
+    technological ability.</p>
+
+    <p><strong>Why do some people receive more
+    recognition than others?</strong></p>
+  </div>
 </section>
 
 <section>
-    <h2>Meet the innovators</h2>
+  <h2>Test your knowledge</h2>
 
-    <div class="grid">
+  <p id="progress"></p>
 
-        <article class="profile">
-            <h3>Daphne Oram</h3>
-            <p class="role">Electronic music pioneer</p>
-            <p>Co-founded the BBC Radiophonic Workshop
-            and developed Oramics, a technique for
-            creating electronic sounds through drawing.</p>
-            <a href="https://www.daphneoram.org/">
-                Explore the Daphne Oram Trust
-            </a>
-        </article>
+  <h3 id="question" tabindex="-1"></h3>
 
-        <article class="profile">
-            <h3>Florence Price</h3>
-            <p class="role">Composer</p>
-            <p>Her Symphony No. 1 was performed by the
-            Chicago Symphony Orchestra in 1933,
-            a landmark for African American women
-            in classical music.</p>
-        </article>
+  <div id="answers"></div>
 
-        <article class="profile">
-            <h3>Wendy Carlos</h3>
-            <p class="role">Electronic music innovator</p>
-            <p>Helped bring synthesiser music to a wider
-            audience through her influential album
-            Switched-On Bach.</p>
-        </article>
+  <div id="feedback" role="status"
+    aria-live="polite"></div>
 
-        <article class="profile">
-            <h3>Marin Alsop</h3>
-            <p class="role">Conductor</p>
-            <p>Became the first woman to conduct the
-            Last Night of the Proms in 2013.</p>
-            <a href="https://www.marinalsop.com/">
-                Explore her work
-            </a>
-        </article>
-
-        <article class="profile">
-            <h3>Pauline Oliveros</h3>
-            <p class="role">Composer and sound innovator</p>
-            <p>Developed Deep Listening, exploring
-            sound, attention, improvisation and
-            collective musical experience.</p>
-            <a href="https://www.deeplistening.rpi.edu/">
-                Explore Deep Listening
-            </a>
-        </article>
-
-        <article class="profile">
-            <h3>Suzanne Ciani</h3>
-            <p class="role">Electronic musician and sound designer</p>
-            <p>Pioneered creative approaches to
-            electronic sound using modular synthesis,
-            including the Buchla synthesiser.</p>
-        </article>
-
-    </div>
+  <button id="next" type="button" hidden>
+    Next question
+  </button>
 </section>
 
 <section>
-    <h2>Myth or reality?</h2>
+  <h2>Meet the innovators</h2>
 
-    <p>Explore some common assumptions about music
-    and technological expertise.</p>
+  <article class="profile">
+    <h3>Daphne Oram</h3>
+    <strong>Electronic music and technology</strong>
 
-    <div id="myths"></div>
+    <p>Co-founded the BBC Radiophonic Workshop
+    and developed Oramics, a technique for
+    creating electronic sound through drawing.</p>
+
+    <a href="https://www.daphneoram.org/">
+      Discover Daphne Oram
+    </a>
+  </article>
+
+  <article class="profile">
+    <h3>Florence Price</h3>
+    <strong>Composition</strong>
+
+    <p>The first African American woman to have
+    a symphony performed by a major American
+    orchestra, in 1933.</p>
+  </article>
+
+  <article class="profile">
+    <h3>Marin Alsop</h3>
+    <strong>Conducting</strong>
+
+    <p>The first woman to conduct the Last Night
+    of the Proms, in 2013.</p>
+
+    <a href="https://www.marinalsop.com/">
+      Discover Marin Alsop
+    </a>
+  </article>
+
+  <article class="profile">
+    <h3>Wendy Carlos</h3>
+    <strong>Electronic music innovation</strong>
+
+    <p>Helped popularise synthesiser music through
+    her influential album Switched-On Bach.</p>
+  </article>
+
+  <article class="profile">
+    <h3>Pauline Oliveros</h3>
+    <strong>Composition and musical experimentation</strong>
+
+    <p>Developed Deep Listening, exploring sound,
+    improvisation and collective musical experience.</p>
+  </article>
+
+  <article class="profile">
+    <h3>Suzanne Ciani</h3>
+    <strong>Sound design and synthesis</strong>
+
+    <p>A pioneer of electronic music and creative
+    experimentation with modular synthesisers.</p>
+  </article>
+
+  <article class="profile">
+    <h3>Delia Derbyshire</h3>
+    <strong>Electronic music production</strong>
+
+    <p>Created the electronic realisation of the
+    original Doctor Who theme at the BBC
+    Radiophonic Workshop.</p>
+  </article>
 </section>
 
 <section>
-    <h2>Social justice: A way of thinking</h2>
+  <h2>Become a music technology creator</h2>
 
-    <p>Accessibility is not only about who can use
-    technology. It is also about who can create it.</p>
+  <p>Play your own pentatonic melody using the
+  buttons below or keyboard numbers 1 to 5.</p>
 
-    <p>Consider these questions:</p>
+  <button class="note" data-frequency="261.63">1 - C</button>
+  <button class="note" data-frequency="293.66">2 - D</button>
+  <button class="note" data-frequency="329.63">3 - E</button>
+  <button class="note" data-frequency="392.00">4 - G</button>
+  <button class="note" data-frequency="440.00">5 - A</button>
 
-    <ul>
-        <li>Whose musical contributions are recognised?</li>
-        <li>Whose knowledge and expertise are valued?</li>
-        <li>Who gets to design musical technologies?</li>
-        <li>Whose voices are missing from this application?</li>
-        <li>Who could we invite to co-design its next version?</li>
-    </ul>
+  <p id="soundStatus" role="status"
+    aria-live="polite">Choose a note to begin.</p>
 
-    <label for="reflection">
-        <strong>Your reflection:</strong>
-    </label>
-
-    <textarea id="reflection"
-        placeholder="What assumptions have you reconsidered?">
-    </textarea>
-
-    <button onclick="downloadReflection()">
-        Save my reflection
-    </button>
-
-    <p>Your reflection stays in your browser unless
-    you choose to download it. It is not submitted
-    to a server by this app.</p>
+  <p>You do not need to read musical notation
+  or have formal musical training to experiment
+  with sound.</p>
 </section>
 
 <section>
-    <h2>Become a technology creator</h2>
+  <h2>Reflect and redesign</h2>
 
-    <p>You do not need formal coding qualifications
-    to begin experimenting with technology.</p>
+  <ul>
+    <li>Who gets to create musical technology?</li>
+    <li>Whose musical expertise is recognised?</li>
+    <li>Which women are missing from this app?</li>
+    <li>How could we make this app more accessible?</li>
+    <li>Who could we invite to co-design it?</li>
+  </ul>
 
-    <p>This application was created using HTML,
-    CSS and JavaScript. You can adapt it, add new
-    musicians and redesign it with your community.</p>
+  <label for="reflection">Your ideas:</label>
 
-    <p><strong>From technology users to technology creators.</strong></p>
+  <textarea id="reflection"
+    placeholder="What would you change?"></textarea>
 
-    <a href="https://github.com/">Start creating on GitHub</a>
+  <p>Your reflection is not submitted to a server.</p>
 </section>
 
 </main>
 
 <footer>
-    <p>Beyond the Stereotype</p>
-    <p>Representation • Accessibility • Agency • Co-design</p>
+  <p>Women in Music — Beyond the Stereotype</p>
+  <p>From technology users to technology creators.</p>
 </footer>
 
 <script>
-
 const questions = [
-    {
-        question: "Who co-founded the BBC Radiophonic Workshop?",
-        answers: [
-            "Clara Schumann",
-            "Daphne Oram",
-            "Florence Price"
-        ],
-        correct: 1,
-        explanation: "Daphne Oram was an electronic music pioneer and developed her own sound synthesis technique called Oramics."
-    },
-    {
-        question: "Who became the first woman to conduct the Last Night of the Proms?",
-        answers: [
-            "Marin Alsop",
-            "Nadia Boulanger",
-            "Ethel Smyth"
-        ],
-        correct: 0,
-        explanation: "Marin Alsop conducted the Last Night of the Proms in 2013, challenging longstanding gender barriers in orchestral leadership."
-    },
-    {
-        question: "Who helped popularise synthesiser music through Switched-On Bach?",
-        answers: [
-            "Pauline Oliveros",
-            "Lili Boulanger",
-            "Wendy Carlos"
-        ],
-        correct: 2,
-        explanation: "Wendy Carlos demonstrated the creative possibilities of synthesisers through her influential 1968 album."
-    },
-    {
-        question: "Who developed the practice of Deep Listening?",
-        answers: [
-            "Pauline Oliveros",
-            "Florence Price",
-            "Suzanne Ciani"
-        ],
-        correct: 0,
-        explanation: "Pauline Oliveros developed Deep Listening, encouraging attention to sound, relationships and collective musical experience."
-    },
-    {
-        question: "Who should be involved in designing accessible musical technologies?",
-        answers: [
-            "Only professional engineers",
-            "Only professional musicians",
-            "People with diverse expertise, including intended users"
-        ],
-        correct: 2,
-        explanation: "Co-design recognises professional expertise and lived experience. Intended users can also be innovators, designers and knowledge producers."
-    }
+  {
+    q: "Who developed Oramics, a technique for creating electronic sound?",
+    a: ["Florence Price", "Daphne Oram", "Marin Alsop"],
+    correct: 1,
+    info: "Daphne Oram was a pioneer of electronic music and technology."
+  },
+  {
+    q: "Who was the first woman to conduct the Last Night of the Proms?",
+    a: ["Marin Alsop", "Clara Schumann", "Wendy Carlos"],
+    correct: 0,
+    info: "Marin Alsop conducted the Last Night of the Proms in 2013."
+  },
+  {
+    q: "Who helped popularise synthesiser music through Switched-On Bach?",
+    a: ["Ethel Smyth", "Florence Price", "Wendy Carlos"],
+    correct: 2,
+    info: "Wendy Carlos helped demonstrate the creative possibilities of synthesisers."
+  },
+  {
+    q: "Who developed Deep Listening?",
+    a: ["Pauline Oliveros", "Marin Alsop", "Delia Derbyshire"],
+    correct: 0,
+    info: "Pauline Oliveros explored listening, improvisation and collective creativity."
+  },
+  {
+    q: "Who can become a music technology designer?",
+    a: [
+      "Only professional engineers",
+      "Only trained musicians",
+      "Anyone with appropriate opportunities and support"
+    ],
+    correct: 2,
+    info: "Gender, disability and formal qualifications should not determine who gets to innovate."
+  }
 ];
 
 let current = 0;
 let fontSize = 18;
+let audioContext;
+
+const question = document.getElementById("question");
+const answers = document.getElementById("answers");
+const feedback = document.getElementById("feedback");
+const next = document.getElementById("next");
 
 function showQuestion() {
+  const item = questions[current];
 
-    const item = questions[current];
+  document.getElementById("progress").textContent =
+    "Question " + (current + 1) + " of " + questions.length;
 
-    document.getElementById("progress").textContent =
-        "Question " + (current + 1) + " of " + questions.length;
+  question.textContent = item.q;
+  answers.innerHTML = "";
+  feedback.textContent = "Choose an answer.";
+  next.hidden = true;
 
-    document.getElementById("question").textContent =
-        item.question;
+  item.a.forEach(function(answer, index) {
+    const button = document.createElement("button");
 
-    const answers = document.getElementById("answers");
-    answers.replaceChildren();
+    button.type = "button";
+    button.className = "answer";
+    button.textContent = answer;
 
-    document.getElementById("feedback").textContent =
-        "Choose an answer to discover more.";
+    button.addEventListener("click", function() {
+      if (index === item.correct) {
+        feedback.textContent = "Correct! " + item.info;
+      } else {
+        feedback.textContent =
+          "Discover the answer: " +
+          item.a[item.correct] + ". " + item.info;
+      }
 
-    document.getElementById("next").hidden = true;
+      answers.querySelectorAll("button").forEach(function(b) {
+        b.disabled = true;
+      });
 
-    item.answers.forEach((answer, index) => {
+      next.hidden = false;
 
-        const button = document.createElement("button");
-
-        button.textContent = answer;
-        button.className = "answer";
-
-        button.onclick = () => checkAnswer(index);
-
-        answers.appendChild(button);
-    });
-}
-
-function checkAnswer(index) {
-
-    const item = questions[current];
-
-    let message;
-
-    if (index === item.correct) {
-        message = "Correct! ";
-    } else {
-        message = "The answer is " +
-            item.answers[item.correct] + ". ";
-    }
-
-    document.getElementById("feedback").textContent =
-        message + item.explanation;
-
-    document.querySelectorAll(".answer").forEach(button => {
-        button.disabled = true;
-    });
-
-    const next = document.getElementById("next");
-
-    next.textContent =
+      next.textContent =
         current === questions.length - 1
         ? "Start again"
         : "Next question";
 
-    next.hidden = false;
-    next.focus();
-}
-
-function nextQuestion() {
-    current = (current + 1) % questions.length;
-    showQuestion();
-    document.getElementById("question").focus();
-}
-
-const myths = [
-    {
-        statement: "Technology development is mainly a male activity.",
-        explanation: "Technological creativity is not determined by gender. Women have made significant contributions to electronic music, sound design and musical innovation."
-    },
-    {
-        statement: "You need formal coding qualifications to create a musical app.",
-        explanation: "Free coding platforms and AI-assisted tools can help beginners develop prototypes. However, learning, testing and collaboration remain important."
-    },
-    {
-        statement: "Disabled people are users of accessible technology rather than its designers.",
-        explanation: "Disabled people can be designers, engineers, musicians and innovators. Lived experience can provide valuable design knowledge."
-    },
-    {
-        statement: "Making technology freely available automatically makes it inclusive.",
-        explanation: "Free access does not remove every barrier. Digital literacy, accessibility, equipment, language and decision-making power also matter."
-    }
-];
-
-function showMyths() {
-
-    const container = document.getElementById("myths");
-
-    myths.forEach((myth, index) => {
-
-        const article = document.createElement("article");
-
-        const statement = document.createElement("h3");
-        statement.textContent = myth.statement;
-
-        const button = document.createElement("button");
-        button.textContent = "Challenge this assumption";
-        button.setAttribute("aria-expanded", "false");
-        button.setAttribute("aria-controls", "myth-" + index);
-
-        const explanation = document.createElement("p");
-        explanation.id = "myth-" + index;
-        explanation.textContent = myth.explanation;
-        explanation.hidden = true;
-
-        button.onclick = () => {
-
-            explanation.hidden = !explanation.hidden;
-
-            button.setAttribute(
-                "aria-expanded",
-                String(!explanation.hidden)
-            );
-
-            button.textContent = explanation.hidden
-                ? "Challenge this assumption"
-                : "Hide explanation";
-        };
-
-        article.append(statement, button, explanation);
-        container.appendChild(article);
+      next.focus();
     });
+
+    answers.appendChild(button);
+  });
 }
 
-function changeText(amount) {
+next.addEventListener("click", function() {
+  current = (current + 1) % questions.length;
+  showQuestion();
+  question.focus();
+});
 
-    fontSize = Math.max(16, Math.min(30, fontSize + amount));
+document.getElementById("contrast").addEventListener("click", function() {
+  const enabled = document.body.classList.toggle("dark");
+  this.setAttribute("aria-pressed", String(enabled));
+});
 
-    document.body.style.fontSize = fontSize + "px";
+document.getElementById("larger").addEventListener("click", function() {
+  fontSize = Math.min(32, fontSize + 2);
+  document.body.style.fontSize = fontSize + "px";
+});
+
+document.getElementById("reset").addEventListener("click", function() {
+  fontSize = 18;
+  document.body.style.fontSize = "18px";
+  document.body.classList.remove("dark");
+
+  document.getElementById("contrast")
+    .setAttribute("aria-pressed", "false");
+});
+
+document.getElementById("reveal").addEventListener("click", function() {
+  const content = document.getElementById("assumption");
+
+  content.hidden = !content.hidden;
+
+  this.setAttribute("aria-expanded", String(!content.hidden));
+
+  this.textContent = content.hidden
+    ? "Challenge your assumptions"
+    : "Hide reflection";
+});
+
+async function playNote(frequency, name) {
+  const Audio = window.AudioContext || window.webkitAudioContext;
+
+  if (!Audio) {
+    document.getElementById("soundStatus").textContent =
+      "Audio is not supported by this browser.";
+    return;
+  }
+
+  try {
+    if (!audioContext) {
+      audioContext = new Audio();
+    }
+
+    await audioContext.resume();
+
+    const oscillator = audioContext.createOscillator();
+    const gain = audioContext.createGain();
+    const time = audioContext.currentTime;
+
+    oscillator.type = "sine";
+    oscillator.frequency.value = frequency;
+
+    gain.gain.setValueAtTime(0.001, time);
+    gain.gain.exponentialRampToValueAtTime(0.15, time + 0.03);
+    gain.gain.exponentialRampToValueAtTime(0.001, time + 0.6);
+
+    oscillator.connect(gain);
+    gain.connect(audioContext.destination);
+
+    oscillator.start(time);
+    oscillator.stop(time + 0.65);
+
+    document.getElementById("soundStatus").textContent =
+      "Playing " + name;
+  } catch (error) {
+    document.getElementById("soundStatus").textContent =
+      "Sound could not start. Try pressing a note again.";
+  }
 }
 
-function toggleContrast() {
+const notes = document.querySelectorAll(".note");
 
-    const enabled = document.body.classList.toggle("contrast");
+notes.forEach(function(button) {
+  button.addEventListener("click", function() {
+    playNote(Number(button.dataset.frequency), button.textContent);
+  });
+});
 
-    document.getElementById("contrastButton")
-        .setAttribute("aria-pressed", String(enabled));
-}
+document.addEventListener("keydown", function(event) {
+  if (event.target.matches("input, textarea, select") ||
+      event.target.isContentEditable ||
+      event.repeat ||
+      event.ctrlKey ||
+      event.metaKey ||
+      event.altKey) {
+    return;
+  }
 
-function resetAccessibility() {
+  const number = Number(event.key);
 
-    fontSize = 18;
-    document.body.style.fontSize = "18px";
-    document.body.classList.remove("contrast");
-
-    document.getElementById("contrastButton")
-        .setAttribute("aria-pressed", "false");
-}
-
-function downloadReflection() {
-
-    const reflection =
-        document.getElementById("reflection").value;
-
-    const file = new Blob(
-        [reflection],
-        { type: "text/plain" }
-    );
-
-    const url = URL.createObjectURL(file);
-
-    const link = document.createElement("a");
-    link.href = url;
-    link.download = "my-social-justice-reflection.txt";
-
-    link.click();
-    URL.revokeObjectURL(url);
-}
+  if (number >= 1 && number <= 5) {
+    notes[number - 1].click();
+  }
+});
 
 showQuestion();
-showMyths();
-
 </script>
 
 </body>
